@@ -1,5 +1,7 @@
 # metaltura/domain
 
+> **Dépôt archivé.** La bibliothèque metaltura tient maintenant dans un seul dépôt, [`metaltura/library`](https://github.com/metaltura/library), à partir de son étiquette [`v3.0.0`](https://github.com/metaltura/library/tree/v3.0.0) (PLAT-1780). Ce dépôt reste lisible à ses étiquettes `v1.0.0` à `v2.1.0`.
+
 Le métamodèle de domaine de la librairie metaltura : ce qu'on décrit d'un métier avant de choisir une technologie. Les patrons des autres dépôts partent d'un modèle de domaine pour écrire une application.
 
 ## Ce qu'il contient
